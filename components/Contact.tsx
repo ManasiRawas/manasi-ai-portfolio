@@ -1,90 +1,40 @@
 export default function Contact() {
-    return (
-      <section className="py-24 px-6 text-white">
-        <div className="max-w-4xl mx-auto text-center space-y-10">
-  
-          {/* Heading */}
-          <div>
-            <h2 className="text-4xl font-bold">
-              Let’s Build Something Impactful
-            </h2>
-            <p className="text-gray-400 mt-3">
-              Open to Data Analyst, BI Engineer, Data Scientist & AI Engineer roles globally
-            </p>
+  return (
+    <section id="contact" className="bg-[#030914] px-6 py-24 text-white">
+      <div className="mx-auto max-w-6xl">
+        <div className="rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-[#172943] via-[#101E34] to-[#0B1424] p-8 shadow-2xl md:p-12">
+          <p className="font-mono text-xs tracking-[0.2em] text-cyan-300">05 / OPEN TO OPPORTUNITIES · 2026</p>
+          <div className="mt-5 grid gap-10 md:grid-cols-[1.2fr_.8fr]">
+            <div>
+              <h2 className="text-4xl font-black leading-tight md:text-6xl">LET’S BUILD<br />WHAT’S NEXT.</h2>
+              <p className="mt-5 max-w-2xl leading-7 text-slate-300">
+                I’m interested in opportunities where data quality, analytics, reporting,
+                automation and applied AI can help teams make better decisions. Open to
+                remote, hybrid and international teams.
+              </p>
+              <p className="mt-6 font-mono text-xs leading-6 text-cyan-200">
+                TARGET ROLES<br />
+                Data Operations Analyst · Data Analyst · BI / Reporting Analyst · Business Analyst ·
+                Product Analyst · Analytics Engineer · AI Evaluation / ML Analyst
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="mailto:manasirawas26@gmail.com" className="rounded-lg bg-cyan-300 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-cyan-200">Email Me ↗</a>
+                <a href="https://linkedin.com/in/manasi-rawas-analytics" target="_blank" rel="noreferrer" className="rounded-lg border border-white/20 px-5 py-3 text-sm font-semibold hover:border-cyan-300 hover:text-cyan-200">LinkedIn ↗</a>
+              </div>
+            </div>
+            <div className="rounded-xl border border-white/10 bg-slate-950/50 p-6">
+              <p className="font-mono text-xs text-cyan-300">CONTACT.ENDPOINTS</p>
+              <dl className="mt-5 space-y-4 text-sm">
+                <div><dt className="font-mono text-[10px] text-slate-500">EMAIL</dt><dd className="mt-1">manasirawas26@gmail.com</dd></div>
+                <div><dt className="font-mono text-[10px] text-slate-500">PHONE</dt><dd className="mt-1">+91 98607 92769</dd></div>
+                <div><dt className="font-mono text-[10px] text-slate-500">LOCATION</dt><dd className="mt-1">Pune, Maharashtra, India</dd></div>
+                <div><dt className="font-mono text-[10px] text-slate-500">GITHUB</dt><dd className="mt-1"><a href="https://github.com/ManasiRawas" target="_blank" rel="noreferrer" className="text-cyan-300 hover:underline">github.com/ManasiRawas</a></dd></div>
+                <div><dt className="font-mono text-[10px] text-slate-500">PORTFOLIO</dt><dd className="mt-1"><a href="https://manasi-ai-portfolio-fmnw6a04a-manasi-rawas.vercel.app" target="_blank" rel="noreferrer" className="text-cyan-300 hover:underline">MANASI AI OS ↗</a></dd></div>
+              </dl>
+            </div>
           </div>
-  
-          {/* Value Statement */}
-          <p className="text-gray-300 max-w-2xl mx-auto">
-            I specialize in turning data into actionable insights, building automated systems,
-            and developing machine learning solutions that improve business decisions.
-            Let’s connect if you’re hiring or collaborating on data-driven products.
-          </p>
-  
-          {/* Contact Details (RESTORED + ENHANCED) */}
-          <div className="text-gray-400 text-sm space-y-2 pt-4">
-            <p>📍 Pune, India</p>
-            <p>📧 manasirawas26@gmail.com</p>
-            <p>📞 +91-9860792769</p>
-  
-            <p>
-              🔗 GitHub:{" "}
-              <a
-                href="https://github.com/ManasiRawas"
-                target="_blank"
-                className="text-blue-400 hover:underline"
-              >
-                github.com/ManasiRawas
-              </a>
-            </p>
-  
-            <p>
-              🔗 LinkedIn:{" "}
-              <a
-                href="https://linkedin.com/in/manasi-rawas-analytics"
-                target="_blank"
-                className="text-blue-400 hover:underline"
-              >
-                linkedin.com/in/manasi-rawas-analytics
-              </a>
-            </p>
-          </div>
-  
-          {/* CTA Buttons */}
-          <div className="flex flex-col md:flex-row justify-center gap-4 pt-4">
-  
-            <a
-              href="mailto:manasirawas26@gmail.com"
-              className="px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-xl transition font-medium"
-            >
-              Email Me
-            </a>
-  
-            <a
-              href="https://linkedin.com/in/manasi-rawas-analytics"
-              target="_blank"
-              className="px-6 py-3 border border-white/20 hover:border-white rounded-xl transition"
-            >
-              Connect on LinkedIn
-            </a>
-  
-            <a
-              href="https://github.com/ManasiRawas"
-              target="_blank"
-              className="px-6 py-3 border border-white/20 hover:border-white rounded-xl transition"
-            >
-              View GitHub
-            </a>
-  
-          </div>
-  
-          {/* Trust / Proof */}
-          <div className="text-sm text-gray-500 pt-6 space-y-1">
-            <p>✔ 3+ years in Data Analytics, BI & AI</p>
-            <p>✔ Built 15+ dashboards & automation systems</p>
-            <p>✔ Improved reporting efficiency by up to 30%</p>
-          </div>
-  
         </div>
-      </section>
-    );
-  }
+      </div>
+    </section>
+  );
+}
