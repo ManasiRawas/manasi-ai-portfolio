@@ -1,93 +1,52 @@
+const groups = [
+  {
+    title: "DATA OPERATIONS & QUALITY",
+    description: "The foundations of reliable analytics and trustworthy reporting.",
+    skills: "Data Processing · Data Quality Assurance · Validation · Reconciliation · Cleansing · Transformation · ETL/ELT · Root Cause Analysis · Troubleshooting · KPI Monitoring · Operational Reporting",
+    accent: "border-cyan-300",
+  },
+  {
+    title: "PROGRAMMING & DATABASES",
+    description: "Tools for preparing, querying and transforming data.",
+    skills: "SQL (CTEs, Window Functions, Query Optimization) · Python · Pandas · NumPy · VBA · MySQL · Oracle SQL · SQL Server · Google BigQuery · dbt · CSV / JSON Processing",
+    accent: "border-blue-400",
+  },
+  {
+    title: "BI & REPORTING",
+    description: "Turning operational and business data into decision-ready views.",
+    skills: "Power BI · DAX · Power Query · Power Pivot · Tableau · Advanced Excel · KPI Dashboards · MIS / Executive Reporting · Data Visualization",
+    accent: "border-violet-400",
+  },
+  {
+    title: "PROJECT & OPERATIONS",
+    description: "Working across teams to deliver clear, documented outcomes.",
+    skills: "Project Coordination · Process Improvement · Technical Documentation · Stakeholder Management · Client Communication · UAT · Agile / Scrum · Jira",
+    accent: "border-lime-300",
+  },
+];
+
 export default function Skills() {
-    return (
-      <section className="py-20 px-6 text-white">
-        <div className="max-w-5xl mx-auto space-y-12">
-  
-          {/* Title */}
-          <div>
-            <h2 className="text-4xl font-bold">
-              Skills That Power My Work
-            </h2>
-            <p className="text-gray-400 mt-2">
-              From data analysis → automation → machine learning systems
-            </p>
-          </div>
-  
-          {/* Story Blocks */}
-          <div className="space-y-10">
-  
-            {/* 1 - Data Foundation */}
-            <div>
-              <h3 className="text-xl font-semibold text-blue-400">
-                📊 Data Foundation
-              </h3>
-              <p className="text-gray-300 mt-2">
-                I started by transforming raw data into meaningful business insights
-                through structured analysis and reporting systems.
-              </p>
-              <p className="text-gray-400 mt-2">
-                SQL · Python (Pandas, NumPy) · Excel · Data Cleaning · EDA · Statistical Analysis
-              </p>
-            </div>
-  
-            {/* 2 - Business Intelligence */}
-            <div>
-              <h3 className="text-xl font-semibold text-purple-400">
-                📈 Business Intelligence & Storytelling
-              </h3>
-              <p className="text-gray-300 mt-2">
-                I built dashboards that helped leadership teams move from guesswork
-                to data-driven decisions.
-              </p>
-              <p className="text-gray-400 mt-2">
-                Power BI (DAX) · Tableau · KPI Reporting · Dashboard Design · Data Visualization
-              </p>
-            </div>
-  
-            {/* 3 - Automation */}
-            <div>
-              <h3 className="text-xl font-semibold text-green-400">
-                ⚙️ Automation & Data Engineering
-              </h3>
-              <p className="text-gray-300 mt-2">
-                I automated repetitive reporting and built pipelines that reduced
-                manual work and improved delivery speed.
-              </p>
-              <p className="text-gray-400 mt-2">
-                Apache Airflow · ETL Pipelines · Workflow Automation · Git · GitHub
-              </p>
-            </div>
-  
-            {/* 4 - AI / ML */}
-            <div>
-              <h3 className="text-xl font-semibold text-pink-400">
-                🤖 AI & Machine Learning
-              </h3>
-              <p className="text-gray-300 mt-2">
-                I moved into predictive systems, building models that forecast
-                patterns and improve decision accuracy.
-              </p>
-              <p className="text-gray-400 mt-2">
-                Scikit-learn · Regression · Classification · Clustering · Feature Engineering · Model Evaluation
-              </p>
-            </div>
-  
-            {/* 5 - System Thinking */}
-            <div>
-              <h3 className="text-xl font-semibold text-yellow-400">
-                🧠 Product & System Thinking
-              </h3>
-              <p className="text-gray-300 mt-2">
-                I connect business problems with technical solutions through structured
-                requirements and scalable design thinking.
-              </p>
-              <p className="text-gray-400 mt-2">
-                Stakeholder Management · Agile · Requirements Gathering · Process Optimization · Project Coordination
-              </p>
-            </div>
-  
-          </div>
+  return (
+    <section id="skills" className="bg-[#030914] px-6 py-24 text-white">
+      <div className="mx-auto max-w-6xl">
+        <p className="mb-3 font-mono text-xs tracking-[0.2em] text-cyan-300">04 / SKILL MAP</p>
+        <h2 className="text-3xl font-black md:text-5xl">The toolkit behind the work.</h2>
+        <p className="mt-3 max-w-3xl text-slate-400">A practical mix of data quality, programming, BI delivery and project operations.</p>
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
+          {groups.map((group, index) => (
+            <article key={group.title} className={`rounded-xl border border-white/10 border-l-4 ${group.accent} bg-slate-900/70 p-6`}>
+              <p className="font-mono text-xs text-cyan-300">0{index + 1} / CAPABILITY</p>
+              <h3 className="mt-3 text-lg font-bold">{group.title}</h3>
+              <p className="mt-2 text-sm text-slate-400">{group.description}</p>
+              <p className="mt-4 border-t border-white/10 pt-4 text-sm leading-7 text-slate-200">{group.skills}</p>
+            </article>
+          ))}
         </div>
-      </section>
-    );
-  }
+        <div className="mt-5 rounded-xl border border-dashed border-white/15 bg-slate-950/50 p-5">
+          <p className="font-mono text-xs text-cyan-300">FOUNDATIONAL KNOWLEDGE / LEARNING</p>
+          <p className="mt-2 text-sm leading-6 text-slate-400">eDiscovery fundamentals · EDRM · RelativityOne concepts · Metadata · Regex · XML parsing · Shell scripting · NoSQL · Data security · Encryption · Compliance · Data governance</p>
+        </div>
+      </div>
+    </section>
+  );
+}
